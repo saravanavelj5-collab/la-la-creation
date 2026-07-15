@@ -1,0 +1,6 @@
+{
+  "name": "LA LA Creation",
+  "description": "A premium, luxury, modern fashion boutique e-commerce brand specializing in high-end women's fashion and lifestyle collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
